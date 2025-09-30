@@ -1,0 +1,163 @@
+/*
+Theme Name: HackerForensics Solutions
+Theme URI: https://hackerforensics.co.zw
+Author: Claudius Mainja
+Author URI: https://www.claudius-mainja.com
+Description: A professional cybersecurity company theme for HackerForensics Solutions featuring comprehensive digital forensics, cyber risk management, and incident response services.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: hackerforensics
+Tags: business, cybersecurity, one-column, custom-colors, custom-menu, featured-images, flexible-header, full-width-template, theme-options
+*/
+
+:root {
+    --primary-color: #02355B;
+    --accent-color: #21B0C7;
+}
+
+.bg-primary { background-color: var(--primary-color); }
+.bg-accent { background-color: var(--accent-color); }
+.text-primary { color: var(--primary-color); }
+.text-accent { color: var(--accent-color); }
+.border-primary { border-color: var(--primary-color); } 
+.dm-serif { font-family: 'DM Serif Text', serif; }
+.montserrat { font-family: 'Montserrat', sans-serif; }
+
+.floating { animation: float 6s ease-in-out infinite; }
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.pulse-glow { animation: pulse-glow 2s infinite; }
+@keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px rgba(33, 176, 199, 0.4); }
+    50% { box-shadow: 0 0 40px rgba(33, 176, 199, 0.8); }
+}
+
+.slide-in-left { animation: slideInLeft 1s ease-out; }
+@keyframes slideInLeft {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.slide-in-right { animation: slideInRight 1s ease-out; }
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.fade-in-up { animation: fadeInUp 1s ease-out; }
+@keyframes fadeInUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.typewriter {
+    overflow: hidden;
+    border-right: .15em solid #21B0C7;
+    white-space: wrap;
+    margin: 0 auto;
+    letter-spacing: .15em;
+    animation: typing 2.5s steps(40, end), blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #21B0C7; }
+}
+
+.matrix-bg {
+    background: linear-gradient(45deg, #02355B 25%, transparent 25%, transparent 75%, #02355B 75%),
+                linear-gradient(45deg, #02355B 25%, transparent 25%, transparent 75%, #02355B 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+    opacity: 0.1;
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #02355B 0%, #21B0C7 100%);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(33, 176, 199, 0.4);
+}
+
+.high-contrast {
+    filter: contrast(150%);
+}
+
+.reduce-motion * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+}
+
+a:focus, button:focus, [tabindex]:focus {
+    outline: 2px solid #21B0C7;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.focus\:not-sr-only:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+}
+
+body:not(.loaded) .fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+body.loaded .fade-in-up {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.card-hover {
+    transform: translateZ(0);
+}
+
+.card-hover:hover {
+    transform: translateY(-5px) translateZ(0);
+}
+
+.text-contrast {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
